@@ -1,0 +1,70 @@
+{
+ "front": [
+  {
+   "file": "front/titlepage.md",
+   "kind": "title"
+  },
+  {
+   "file": "front/copyright.md",
+   "kind": "plain"
+  },
+  {
+   "file": "front/preface.md",
+   "kind": "plain"
+  },
+  {
+   "file": "@toc",
+   "kind": "toc"
+  }
+ ],
+ "parts": [
+  {
+   "file": "front/part1.md",
+   "title": "第一编　来路",
+   "chapters": [
+    "ch01",
+    "ch02",
+    "ch03"
+   ]
+  },
+  {
+   "file": "front/part2.md",
+   "title": "第二编　原理",
+   "chapters": [
+    "ch04",
+    "ch05",
+    "ch06",
+    "ch07"
+   ]
+  },
+  {
+   "file": "front/part3.md",
+   "title": "第三编　应用",
+   "chapters": [
+    "ch08",
+    "ch09",
+    "ch10"
+   ]
+  },
+  {
+   "file": "front/part4.md",
+   "title": "第四编　前沿",
+   "chapters": [
+    "ch11",
+    "ch12"
+   ]
+  }
+ ],
+ "appendix": [
+  {
+   "file": "appendix/glossary.md",
+   "kind": "appendix"
+  }
+ ],
+ "back": [
+  {
+   "file": "front/postscript.md",
+   "kind": "plain"
+  }
+ ]
+}

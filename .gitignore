@@ -1,0 +1,9 @@
+_private/
+_pagesim/
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+Thumbs.db
+papers/
+books/build/__pycache__/
